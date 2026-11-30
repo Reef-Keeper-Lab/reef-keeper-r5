@@ -2,9 +2,9 @@
 
 ## Current position
 
-Project foundation is being prepared. All physical build and assay-validation work remains **not started**. Do not change a step to complete based only on this plan, generated code, or synthetic data.
+The project foundation was merged in PR #1. On 2026-11-30, the first KH/low-range PO4 source review and candidate bench BOM were documented in [BENCH_VALIDATION.md](BENCH_VALIDATION.md). **Step 1 remains in progress:** exact selected-product SDS, batch/reference certificates, a characterized PO4 matrix, and available mV/volumetric equipment still need to be resolved. All physical build and assay-validation work remains **not started**. Do not change a step to complete based only on documentation, generated code, or synthetic data.
 
-The immediate work package is **Step 1 plus preparation for Step 2**: establish reproducible KH and low-range PO4 bench methods, a minimal candidate equipment list, and the sources needed to conduct those experiments safely. Preserve the eventual five-analyte goal without purchasing or implementing the entire system now.
+The immediate work package remains **Step 1 plus preparation for Step 2**. Working proposals are a 50 mL manual open-cell KH titration with raw mV acquisition and Tropic Marin 28350 PO4 Pro with a separately calibrated optical readout. Obtain the missing supplier/reference evidence and identify equipment already available before preparing chemical experiments. Dry optical acquisition is separable once electrical compatibility is checked. Preserve the eventual five-analyte goal without purchasing or implementing the entire system now.
 
 These steps organize engineering dependencies, not extra approval ceremonies. Record progress in the existing issue/PR discussion and update this document when a real decision changes.
 

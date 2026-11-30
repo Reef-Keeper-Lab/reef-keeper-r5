@@ -4,7 +4,7 @@
 
 Build Reef Keeper R5 under the Reef Keeper Lab project: an experimental scheduled analyzer for an approximately 90 L reef aquarium. The owner-reported volume is a planning input, not a measured effective water volume.
 
-Current evidence is limited to planning. No components have been qualified, no experimental data have been collected, and no instrument performance is established by these documents.
+Current evidence is limited to planning and the KH/PO4 source review in [BENCH_VALIDATION.md](BENCH_VALIDATION.md). No components have been qualified, no experimental data have been collected, and no instrument performance is established by these documents.
 
 The initial success condition is trustworthy measurement and explicit failure reporting, not automatic chemical correction of the aquarium.
 
@@ -41,7 +41,7 @@ Keep analyte basis explicit. Results for nitrate-nitrogen, phosphorus, total pho
 | Controller | Local development board, with ESP32-S3 as a candidate | Required interfaces, electrical isolation, safe startup, suitable software support |
 | Chemistry chambers | One KH chamber and one shared optical chamber initially | Compatibility across sample volumes and assays; split the optical chamber only if evidence requires it |
 
-Candidate families from planning include commercial liquid Ca/Mg/NO3 test reagents, a low-range phosphate color test, a dedicated pH interface, a spectral or multi-channel optical sensor, and stepper-driven syringe delivery for titration. These are not an approved bill of materials. Exact products, revisions, suppliers, storage limits, and SDS remain to be checked.
+Candidate families from planning include commercial liquid Ca/Mg/NO3 test reagents, a low-range phosphate color test, a dedicated pH interface, a spectral or multi-channel optical sensor, and stepper-driven syringe delivery for titration. These are not an approved bill of materials. The first KH/PO4 source-reviewed proposals, candidate BOM and remaining exact-product/SDS/reference gaps are recorded in [BENCH_VALIDATION.md](BENCH_VALIDATION.md); source review is not component or assay qualification.
 
 ## Operating constraints
 

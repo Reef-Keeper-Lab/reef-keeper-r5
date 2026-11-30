@@ -2,7 +2,7 @@
 
 **Reef Keeper Lab** is the project. **Reef Keeper R5** is the experimental device: a scheduled aquarium-water analyzer targeting **KH, Ca, Mg, NO3, and PO4**. R5 means five target measurements, not a fifth-generation product.
 
-> **Status: project foundation and bench-method planning.** No hardware, firmware, assay accuracy, or aquarium deployment has been validated. This repository must not be treated as a build-ready or aquarium-safe instrument design.
+> **Status: foundation merged; KH/PO4 source review and bench preparation in progress.** No hardware, firmware, assay accuracy, or aquarium deployment has been validated. This repository must not be treated as a build-ready or aquarium-safe instrument design.
 
 ## Language and agent instructions
 
@@ -27,7 +27,7 @@ The starting design hypothesis uses a dedicated pH-monitored titration chamber f
 
 ## Immediate work
 
-Prepare reproducible **manual KH titration** and **low-range PO4 optical** experiments before purchasing a full pump bank or implementing all five assays. Confirm the exact manufacturer instructions, SDS, suitable reference materials, and practical bench equipment first.
+The first source review proposes **manual 50 mL KH titration with raw electrode mV acquisition** and **Tropic Marin 28350 PO4 Pro with an independently calibrated optical readout**. See [Bench validation](docs/BENCH_VALIDATION.md) for checked sources, a minimal candidate BOM and unresolved SDS/reference information. Obtain the exact selected-product documents and identify available equipment before chemical trials; no wet-bench accuracy has been established. Do not purchase a full pump bank or implement all five assays yet.
 
 The full five-analyte system is the destination, not the next coding task. No purchase, experiment, or remote device actuation is authorized merely by listing a candidate in these documents.
 
