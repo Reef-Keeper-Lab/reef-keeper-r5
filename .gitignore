@@ -1,0 +1,15 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Local operating-system files
+.DS_Store
+Thumbs.db
+
+# Python-generated files, if analysis code is added
+__pycache__/
+*.py[cod]
+.venv/
+
+# Do not ignore experimental data or calibration evidence globally.
